@@ -1,0 +1,265 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E52F40D-0E58-40D7-B0AD-6E1AD9BDEAEE}|src\\TaskTracker.Application\\TaskTracker.Application.csproj|c:\\users\\admin\\onedrive\\.net assessments\\technical adoption lead assessment\\original code\\src\\tasktracker.application\\interfaces\\irefreshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E52F40D-0E58-40D7-B0AD-6E1AD9BDEAEE}|src\\TaskTracker.Application\\TaskTracker.Application.csproj|solutionrelative:src\\tasktracker.application\\interfaces\\irefreshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E52F40D-0E58-40D7-B0AD-6E1AD9BDEAEE}|src\\TaskTracker.Application\\TaskTracker.Application.csproj|c:\\users\\admin\\onedrive\\.net assessments\\technical adoption lead assessment\\original code\\src\\tasktracker.application\\dtos\\taskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E52F40D-0E58-40D7-B0AD-6E1AD9BDEAEE}|src\\TaskTracker.Application\\TaskTracker.Application.csproj|solutionrelative:src\\tasktracker.application\\dtos\\taskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E52F40D-0E58-40D7-B0AD-6E1AD9BDEAEE}|src\\TaskTracker.Application\\TaskTracker.Application.csproj|c:\\users\\admin\\onedrive\\.net assessments\\technical adoption lead assessment\\original code\\src\\tasktracker.application\\dtos\\pagedresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E52F40D-0E58-40D7-B0AD-6E1AD9BDEAEE}|src\\TaskTracker.Application\\TaskTracker.Application.csproj|solutionrelative:src\\tasktracker.application\\dtos\\pagedresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E52F40D-0E58-40D7-B0AD-6E1AD9BDEAEE}|src\\TaskTracker.Application\\TaskTracker.Application.csproj|c:\\users\\admin\\onedrive\\.net assessments\\technical adoption lead assessment\\original code\\src\\tasktracker.application\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E52F40D-0E58-40D7-B0AD-6E1AD9BDEAEE}|src\\TaskTracker.Application\\TaskTracker.Application.csproj|solutionrelative:src\\tasktracker.application\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE3F5A6-7AF7-45D4-85CB-48122E5AC0D6}|src\\TaskTracker.API\\TaskTracker.API.csproj|c:\\users\\admin\\onedrive\\.net assessments\\technical adoption lead assessment\\original code\\src\\tasktracker.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE3F5A6-7AF7-45D4-85CB-48122E5AC0D6}|src\\TaskTracker.API\\TaskTracker.API.csproj|solutionrelative:src\\tasktracker.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE3F5A6-7AF7-45D4-85CB-48122E5AC0D6}|src\\TaskTracker.API\\TaskTracker.API.csproj|c:\\users\\admin\\onedrive\\.net assessments\\technical adoption lead assessment\\original code\\src\\tasktracker.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FAE3F5A6-7AF7-45D4-85CB-48122E5AC0D6}|src\\TaskTracker.API\\TaskTracker.API.csproj|solutionrelative:src\\tasktracker.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE3F5A6-7AF7-45D4-85CB-48122E5AC0D6}|src\\TaskTracker.API\\TaskTracker.API.csproj|c:\\users\\admin\\onedrive\\.net assessments\\technical adoption lead assessment\\original code\\src\\tasktracker.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FAE3F5A6-7AF7-45D4-85CB-48122E5AC0D6}|src\\TaskTracker.API\\TaskTracker.API.csproj|solutionrelative:src\\tasktracker.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE3F5A6-7AF7-45D4-85CB-48122E5AC0D6}|src\\TaskTracker.API\\TaskTracker.API.csproj|c:\\users\\admin\\onedrive\\.net assessments\\technical adoption lead assessment\\original code\\src\\tasktracker.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FAE3F5A6-7AF7-45D4-85CB-48122E5AC0D6}|src\\TaskTracker.API\\TaskTracker.API.csproj|solutionrelative:src\\tasktracker.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE3F5A6-7AF7-45D4-85CB-48122E5AC0D6}|src\\TaskTracker.API\\TaskTracker.API.csproj|c:\\users\\admin\\onedrive\\.net assessments\\technical adoption lead assessment\\original code\\src\\tasktracker.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FAE3F5A6-7AF7-45D4-85CB-48122E5AC0D6}|src\\TaskTracker.API\\TaskTracker.API.csproj|solutionrelative:src\\tasktracker.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{291FD925-7E06-467E-B8DA-129415D86654}|src\\TaskTracker.Infrastructure\\TaskTracker.Infrastructure.csproj|c:\\users\\admin\\onedrive\\.net assessments\\technical adoption lead assessment\\original code\\src\\tasktracker.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{291FD925-7E06-467E-B8DA-129415D86654}|src\\TaskTracker.Infrastructure\\TaskTracker.Infrastructure.csproj|solutionrelative:src\\tasktracker.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E52F40D-0E58-40D7-B0AD-6E1AD9BDEAEE}|src\\TaskTracker.Application\\TaskTracker.Application.csproj|c:\\users\\admin\\onedrive\\.net assessments\\technical adoption lead assessment\\original code\\src\\tasktracker.application\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E52F40D-0E58-40D7-B0AD-6E1AD9BDEAEE}|src\\TaskTracker.Application\\TaskTracker.Application.csproj|solutionrelative:src\\tasktracker.application\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE3F5A6-7AF7-45D4-85CB-48122E5AC0D6}|src\\TaskTracker.API\\TaskTracker.API.csproj|c:\\users\\admin\\onedrive\\.net assessments\\technical adoption lead assessment\\original code\\src\\tasktracker.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE3F5A6-7AF7-45D4-85CB-48122E5AC0D6}|src\\TaskTracker.API\\TaskTracker.API.csproj|solutionrelative:src\\tasktracker.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BEDF2B-51A2-4530-83DE-E3D9A8DE54B2}|tests\\TaskTracker.Tests\\TaskTracker.Tests.csproj|c:\\users\\admin\\onedrive\\.net assessments\\technical adoption lead assessment\\original code\\tests\\tasktracker.tests\\services\\authservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BEDF2B-51A2-4530-83DE-E3D9A8DE54B2}|tests\\TaskTracker.Tests\\TaskTracker.Tests.csproj|solutionrelative:tests\\tasktracker.tests\\services\\authservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E52F40D-0E58-40D7-B0AD-6E1AD9BDEAEE}|src\\TaskTracker.Application\\TaskTracker.Application.csproj|c:\\users\\admin\\onedrive\\.net assessments\\technical adoption lead assessment\\original code\\src\\tasktracker.application\\services\\taskitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E52F40D-0E58-40D7-B0AD-6E1AD9BDEAEE}|src\\TaskTracker.Application\\TaskTracker.Application.csproj|solutionrelative:src\\tasktracker.application\\services\\taskitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E52F40D-0E58-40D7-B0AD-6E1AD9BDEAEE}|src\\TaskTracker.Application\\TaskTracker.Application.csproj|c:\\users\\admin\\onedrive\\.net assessments\\technical adoption lead assessment\\original code\\src\\tasktracker.application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E52F40D-0E58-40D7-B0AD-6E1AD9BDEAEE}|src\\TaskTracker.Application\\TaskTracker.Application.csproj|solutionrelative:src\\tasktracker.application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IRefreshTokenRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.Application\\Interfaces\\IRefreshTokenRepository.cs",
+              "RelativeDocumentMoniker": "src\\TaskTracker.Application\\Interfaces\\IRefreshTokenRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.Application\\Interfaces\\IRefreshTokenRepository.cs",
+              "RelativeToolTip": "src\\TaskTracker.Application\\Interfaces\\IRefreshTokenRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T14:15:41.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.Application\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "src\\TaskTracker.Application\\DTOs\\UserDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.Application\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "src\\TaskTracker.Application\\DTOs\\UserDto.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T14:15:05.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.API\\Dockerfile",
+              "RelativeDocumentMoniker": "src\\TaskTracker.API\\Dockerfile",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.API\\Dockerfile",
+              "RelativeToolTip": "src\\TaskTracker.API\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-20T12:37:52.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\TaskTracker.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.API\\appsettings.Development.json",
+              "RelativeToolTip": "src\\TaskTracker.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-20T08:24:41.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\TaskTracker.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.API\\appsettings.json",
+              "RelativeToolTip": "src\\TaskTracker.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-20T08:24:23.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "src\\TaskTracker.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "src\\TaskTracker.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:23:19.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.Application\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "src\\TaskTracker.Application\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.Application\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "src\\TaskTracker.Application\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:22:55.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TaskItemService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.Application\\Services\\TaskItemService.cs",
+              "RelativeDocumentMoniker": "src\\TaskTracker.Application\\Services\\TaskItemService.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.Application\\Services\\TaskItemService.cs",
+              "RelativeToolTip": "src\\TaskTracker.Application\\Services\\TaskItemService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:19:37.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "src\\TaskTracker.Application\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "src\\TaskTracker.Application\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:19:29.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PagedResultDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.Application\\DTOs\\PagedResultDto.cs",
+              "RelativeDocumentMoniker": "src\\TaskTracker.Application\\DTOs\\PagedResultDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.Application\\DTOs\\PagedResultDto.cs",
+              "RelativeToolTip": "src\\TaskTracker.Application\\DTOs\\PagedResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:19:22.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.Application\\DTOs\\TaskItemDto.cs",
+              "RelativeDocumentMoniker": "src\\TaskTracker.Application\\DTOs\\TaskItemDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.Application\\DTOs\\TaskItemDto.cs",
+              "RelativeToolTip": "src\\TaskTracker.Application\\DTOs\\TaskItemDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA7wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:19:19.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\TaskTracker.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\TaskTracker.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-20T08:19:04.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\TaskTracker.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.API\\Program.cs",
+              "RelativeToolTip": "src\\TaskTracker.API\\Program.cs",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAAAPwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:18:29.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.API\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "src\\TaskTracker.API\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\src\\TaskTracker.API\\Services\\TokenService.cs",
+              "RelativeToolTip": "src\\TaskTracker.API\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:16:52.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\tests\\TaskTracker.Tests\\Services\\AuthServiceTests.cs",
+              "RelativeDocumentMoniker": "tests\\TaskTracker.Tests\\Services\\AuthServiceTests.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\.NET Assessments\\Technical Adoption Lead Assessment\\Original Code\\tests\\TaskTracker.Tests\\Services\\AuthServiceTests.cs",
+              "RelativeToolTip": "tests\\TaskTracker.Tests\\Services\\AuthServiceTests.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:10:47.928Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

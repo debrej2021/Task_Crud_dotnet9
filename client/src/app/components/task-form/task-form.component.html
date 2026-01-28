@@ -1,0 +1,66 @@
+<div class="modal-overlay" (click)="onCancel()">
+  <div class="modal-content" (click)="$event.stopPropagation()">
+    <div class="modal-header">
+      <h2>{{ task ? 'Edit Task' : 'New Task' }}</h2>
+      <button class="close-btn" (click)="onCancel()">×</button>
+    </div>
+
+    <form [formGroup]="taskForm" (ngSubmit)="onSubmit()">
+      <div class="form-group">
+        <label for="title">Title *</label>
+        <input 
+          type="text" 
+          id="title" 
+          formControlName="title"
+          [class.error]="taskForm.get('title')?.invalid && taskForm.get('title')?.touched">
+      </div>
+
+      <div class="form-group">
+        <label for="description">Description</label>
+        <textarea 
+          id="description" 
+          formControlName="description"
+          rows="4"></textarea>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="status">Status *</label>
+          <select id="status" formControlName="status">
+            <option *ngFor="let statusKey of getStatusKeys()" [ngValue]="statusKey">
+              {{ getStatusLabel(statusKey) }}
+            </option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="priority">Priority *</label>
+          <select id="priority" formControlName="priority">
+            <option *ngFor="let priorityKey of getPriorityKeys()" [ngValue]="priorityKey">
+              {{ getPriorityLabel(priorityKey) }}
+            </option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="dueDate">Due Date</label>
+        <input 
+          type="datetime-local" 
+          id="dueDate" 
+          formControlName="dueDate">
+      </div>
+
+      <div class="error-message" *ngIf="error">{{ error }}</div>
+
+      <div class="form-actions">
+        <button type="button" class="btn btn-secondary" (click)="onCancel()">Cancel</button>
+        <button type="submit" class="btn btn-primary" [disabled]="taskForm.invalid || loading">
+          {{ loading ? 'Saving...' : (task ? 'Update' : 'Create') }}
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
+
+

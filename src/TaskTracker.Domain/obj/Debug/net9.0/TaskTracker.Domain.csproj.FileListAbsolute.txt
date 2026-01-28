@@ -1,0 +1,11 @@
+C:\Users\Admin\OneDrive\.NET Assessments\Technical Adoption Lead Assessment\Original Code\src\TaskTracker.Domain\bin\Debug\net9.0\TaskTracker.Domain.deps.json
+C:\Users\Admin\OneDrive\.NET Assessments\Technical Adoption Lead Assessment\Original Code\src\TaskTracker.Domain\bin\Debug\net9.0\TaskTracker.Domain.dll
+C:\Users\Admin\OneDrive\.NET Assessments\Technical Adoption Lead Assessment\Original Code\src\TaskTracker.Domain\bin\Debug\net9.0\TaskTracker.Domain.pdb
+C:\Users\Admin\OneDrive\.NET Assessments\Technical Adoption Lead Assessment\Original Code\src\TaskTracker.Domain\obj\Debug\net9.0\TaskTracker.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\.NET Assessments\Technical Adoption Lead Assessment\Original Code\src\TaskTracker.Domain\obj\Debug\net9.0\TaskTracker.Domain.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\.NET Assessments\Technical Adoption Lead Assessment\Original Code\src\TaskTracker.Domain\obj\Debug\net9.0\TaskTracker.Domain.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\.NET Assessments\Technical Adoption Lead Assessment\Original Code\src\TaskTracker.Domain\obj\Debug\net9.0\TaskTracker.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\.NET Assessments\Technical Adoption Lead Assessment\Original Code\src\TaskTracker.Domain\obj\Debug\net9.0\TaskTracker.Domain.dll
+C:\Users\Admin\OneDrive\.NET Assessments\Technical Adoption Lead Assessment\Original Code\src\TaskTracker.Domain\obj\Debug\net9.0\refint\TaskTracker.Domain.dll
+C:\Users\Admin\OneDrive\.NET Assessments\Technical Adoption Lead Assessment\Original Code\src\TaskTracker.Domain\obj\Debug\net9.0\TaskTracker.Domain.pdb
+C:\Users\Admin\OneDrive\.NET Assessments\Technical Adoption Lead Assessment\Original Code\src\TaskTracker.Domain\obj\Debug\net9.0\ref\TaskTracker.Domain.dll

@@ -1,0 +1,68 @@
+<div class="register-container">
+  <div class="register-card">
+    <!-- Success Message -->
+    <div *ngIf="success" class="success-message">
+      <h2>🎉 Registration Successful!</h2>
+      <p>Your account has been created successfully.</p>
+      <p>Redirecting to login page in 3 seconds...</p>
+      <button type="button" (click)="goToLogin()" class="btn btn-primary">
+        Go to Login Now
+      </button>
+    </div>
+
+    <!-- Registration Form -->
+    <div *ngIf="!success">
+      <h2>Create Account</h2>
+      
+      <form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+        <div class="form-group">
+          <label for="firstName">First Name</label>
+          <input 
+            type="text" 
+            id="firstName" 
+            formControlName="firstName"
+            [class.error]="registerForm.get('firstName')?.invalid && registerForm.get('firstName')?.touched">
+        </div>
+
+        <div class="form-group">
+          <label for="lastName">Last Name</label>
+          <input 
+            type="text" 
+            id="lastName" 
+            formControlName="lastName"
+            [class.error]="registerForm.get('lastName')?.invalid && registerForm.get('lastName')?.touched">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input 
+            type="email" 
+            id="email" 
+            formControlName="email"
+            [class.error]="registerForm.get('email')?.invalid && registerForm.get('email')?.touched">
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input 
+            type="password" 
+            id="password" 
+            formControlName="password"
+            [class.error]="registerForm.get('password')?.invalid && registerForm.get('password')?.touched">
+          <div class="hint">Password must be at least 6 characters</div>
+        </div>
+
+        <div class="error-message" *ngIf="error">{{ error }}</div>
+
+        <button type="submit" [disabled]="registerForm.invalid || loading" class="btn btn-primary">
+          {{ loading ? 'Creating Account...' : 'Register' }}
+        </button>
+      </form>
+
+      <div class="login-link">
+        Already have an account? <a routerLink="/login">Login here</a>
+      </div>
+    </div>
+  </div>
+</div>
+
